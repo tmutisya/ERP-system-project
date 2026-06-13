@@ -1,0 +1,14 @@
+{
+  "name": "erp-system",
+  "version": "1.0.0",
+  "description": "Multi-module ERP System - HR, Inventory, Accounting, CRM",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
